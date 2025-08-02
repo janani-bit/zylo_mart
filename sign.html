@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login / Signup - ZYLOMART</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #2e3a59;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #1e2942;
+    }
+
+    .toggle-link {
+      color: #2e3a59;
+      margin-top: 10px;
+      display: block;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Login Form -->
+  <div id="login-form">
+    <h2>Login to ZYLOMART</h2>
+    <input type="text" placeholder="" required>
+    <input type="password" placeholder="Password" required>
+    <button onclick="window.location.href='new.html'">Sign Up</button>
+    <button>Login</button>
+    <span class="toggle-link" onclick="toggleForms()">Don't have an account? Sign Up</span>
+  </div>
+
+  <!-- Signup Form -->
+  <div id="signup-form" class="hidden">
+    <h2>Create Account</h2>
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="password" placeholder="Password" required>
+    <input type="password" placeholder="Confirm Password" required>
+    <button onclick="window.location.href='new.html'">Login</button>
+    <button>Sign Up</button>
+    <span class="toggle-link" onclick="toggleForms()">Already have an account? Login</span>
+  </div>
+
+</div>
+
+<script>
+  function toggleForms() {
+    const login = document.getElementById('login-form');
+    const signup = document.getElementById('signup-form');
+    login.classList.toggle('hidden');
+    signup.classList.toggle('hidden');
+  }
+</script>
+
+</body>
+</html>
