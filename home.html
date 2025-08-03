@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Home - ZYLOMART</title>
+  <link rel="myindexsheet" href="myindex.html ">
+  <link rel="wishlistsheet" href="wishlist.html ">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #2196F3, #E91E63); /* blue-pink gradient */
+      background-attachment: fixed;
+      background-size: cover;
+      color: white;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    header img {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+    }
+
+    header h1 {
+      font-style: italic;
+      font-size: 36px;
+      margin: 0;
+    }
+
+    nav {
+      background-color: rgba(255, 255, 255, 0.2);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px;
+      backdrop-filter: blur(4px);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 8px 20px;
+      border: 1px solid #ffffff;
+      border-radius: 8px;
+      transition: 0.3s ease-in-out;
+    }
+
+    nav a:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    section {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .icon-button {
+      display: inline-block;
+      width: 200px;
+      padding: 20px;
+      margin: 20px;
+      border: 2px solid white;
+      border-radius: 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: 0.3s;
+    }
+
+    .icon-button:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://fiverr-res.cloudinary.com/images/q_auto,f_auto/gigs/207099010/original/293de377deeedea449e9ce368566d394da347e0c/make-a-gaming-logo-for-you.jpg.png" alt="Zylomart Logo">
+  <h1>Welcome to ZYLOMART</h1>
+</header>
+
+<nav>
+  <a href="wishlist.html">Wishlist</a>
+  <a href="cart.html">Cart</a>
+  <a href="contact.html">Contact</a>
+  <a href="profile.html">Profile</a>
+</nav>
+
+<section>
+  <a href="wishlist.html" class="icon-button">Go to Wishlist</a>
+  <a href="cart.html" class="icon-button">Go to Cart</a><br>
+  <a href="contact.html" class="icon-button">View Contact Info</a>
+  <a href="profile.html" class="icon-button">View Profile</a>
+   
+
+  <!-- Products Section -->
+<section>
+  <h2>Our Products</h2>
+  <div class="product-grid">
+    <link rel="myindexsheet" href="myindex.html ">
+      <header>
+    <h1>ZYLO</h1>
+  </header>
+
+  <nav>
+    <button onclick="showCategory('electronics')">Electronics</button>
+    <button onclick="showCategory('Dresses')">Dresses</button>
+    <button onclick="showCategory('toys')">Toys</button>
+    <button onclick="showCategory('Chocolate')">Chocolate</button>
+     <button onclick="showCategory('Accessories')">Accessories</button>
+    <button onclick="showCategory('Travel & Luggage')">Travel & Luggage</button>
+    
+  </nav>
+
+  <!-- Category: Electronics -->
+  <div class="product-section" id="electronics">
+    <h2>Electronics</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://images-cdn.ubuy.co.in/654dbabd55d992125c4dc1ac-clearance-smart-home-smart-appliances.jpg"alt="Smartphone"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Smartphone X10</h4>
+        <p>Price: ₹15,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.ubuy.co.in/product/FHPN0ITVK-clearance-smart-home-smart-appliances-7-3-inch-android-13-smart-phone-16gb-dual-sim-standby-7800mah-5g-network-mobile-phone?srsltid=AfmBOoogqYYQnTvyOzKGM8ZHVQcMhhI1KrG_jtVxNdnn0Rek0PSqFeIL">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+        <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2022/10/DE/TM/XL/78198701/unv-s10-mini-portable-bluetooth-speaker.webp"alt="Bluetooth speaker"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Bluetooth Speaker</h4>
+        <p>Price: ₹2,199</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.indiamart.com/proddetail/unv-s10-mini-portable-bluetooth-speaker-24622462448.html?srsltid=AfmBOorq9RD8bWq-1L_0foC-sDAzMABTrvNwF1MIlFRyg7TVjSX0HvAl">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.honor.com/content/dam/honor/common/product-list/laptops/plp-banner/global/magicbook-x16-2025-pc.png"alt="Laptop"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Laptop</h4>
+        <p>Price: ₹54,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.digit.in/news/laptops/laptops-with-1080p-full-hd-displays-that-offer-decent-value-63040.html">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.iphotography.com/wp-content/uploads/2023/06/Best-Cameras-for-Professional-Photography-6.jpg"alt="Camera"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Camera</h4>
+        <p>Price: ₹15,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.bigbasket.com/pd/40329890/fujifilm-instax-mini-12-instant-camera-pastel-blue-1-n/">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+     
+      <div class="product-card">
+        <img src="https://images-cdn.ubuy.co.in/6502ede3e48d7e1ba25edb15-mr-pen-mechanical-switch-calculator.jpg"alt="Calculator"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Calculator</h4>
+        <p>Price: ₹799</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.amazon.in/Creative-Colorful-Electronic-Calculator-Calculators/dp/B0CDX626YK">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+     
+      <div class="product-card">
+        <img src="https://images-static.nykaa.com/media/catalog/product/c/3/c37728cEKACPT-13CLK1-BL_1.jpg?tr=w-500"alt="Clock"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Clock</h4>
+        <p>Price: ₹1,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.nykaa.com/ekhasa-twin-bell-table-clock-blue/p/17174460">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://images-cdn.ubuy.co.in/6687d2b09b073b055632f6c7-smart-watch-for-women-men-couple.jpg"alt="Smartwatch"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Smartwatch</h4>
+        <p>Price: ₹15,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://imoostore.in/products/watch-phone-z1?srsltid=AfmBOoozJSzd0txgiwWEHcjRIgPO6cbr6QiOHCjrABPhS37R0IhXYCOV">view details</a> 
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://craftbymerlin.com/cdn/shop/files/img-4_e1348a37-5893-46c9-843e-92a05873466e.jpg?v=1750077691&width=1090"alt="Airpods"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Airpods</h4>
+        <p>Price: ₹2,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://craftbymerlin.com/products/apple-airpods-pro-2-pink-16-edition?srsltid=AfmBOor22-027C3R6VGPO0B_sDYbe3AolaiutIOYjmy657F9c-9R4fQX">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://in-media.apjonlinecdn.com/catalog/product/cache/b3b166914d87ce343d4dc5ec5117b502/2/8/28C12A-1_T1680352069.png"alt="HP printer"style="width:100%; height:150px; object-fit:cover;">
+        <h4>HP printer</h4>
+        <p>Price: ₹17642</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://timesofindia.indiatimes.com/gadgets-news/hp-launches-officejet-pro-printers-for-small-and-medium-businesses-in-india-price-specs-and-more/articleshow/108114652.cms">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://static.wixstatic.com/media/fd9026_2278803b508a4a38b4b8dc730540d246~mv2.jpg/v1/fill/w_1000,h_1000,al_c,q_85/fd9026_2278803b508a4a38b4b8dc730540d246~mv2.jpg"alt="Oven"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Oven</h4>
+        <p>Price: ₹5,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.amazon.in/Borosil-Toaster-Motorised-Rotisserie-Convection/dp/B09YMX7CZM?th=1">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://media.wired.com/photos/629feede5da297afa9ff5e6f/3:2/w_2400,h_1600,c_limit/Home-Theater-Gear-GettyImages-95781853.jpg"alt="Projector"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Projector</h4>
+        <p>Price: ₹19,999</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.wired.com/story/how-to-buy-a-projector/">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+     
+      <div class="product-card">
+        <img src="https://consistent.in/wp-content/uploads/2025/02/32GB-Pen-Drive.jpeg"alt="USB Drive"style="width:100%; height:150px; object-fit:cover;">
+        <h4>USB Drive</h4>
+        <p>Price: ₹5426</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.amazon.in/SanDisk-Ultra-Flair-USB-64GB/dp/B07SLMR1K6?th=1">view details</a>
+        <button onclick="alert('Added to cart')">Add to Cart</button>
+          <a href="details.html">Shop Now</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Category: Dresses -->
+  <div class="product-section" id="Dresses">
+    <h2>Dresses</h2>
+    <div class="product-grid">
+  
+
+      <div class="product-card">
+        <img src="https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/8938813/2019/4/23/43617a23-3582-4d06-b708-abba4f256ff11556018424232-Roadster-Men-Charcoal-Printed-Round-Neck-T-shirt-64715560184-1.jpg"alt="grey T-shirt"style="width:100%; height:150px; object-fit:cover;">
+        <h4>grey T-shirt</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.cilory.com/essential-polos/191376-nologo-navy-pure-cotton-polo-t-shirt.html?srsltid=AfmBOormo0_12MEZfYJmShF7YdOs7EkGP97zbbUWnBBbc909em0Efh6V">view details</a>
+      </div>
+     
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXWqnRA1C7TXyioojzsSfNa9o03YOhAvt0pvznjCQHQ6iXLCtNJeY454UgDoA5UBBKkQ4&usqp=CAU"alt="printed T-shirt"style="width:100%; height:150px; object-fit:cover;">
+        <h4>printed T-shirt</h4>
+        <p>Price: ₹499</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.rockstarjeans.com/products/navy-printed-casual-t-shirt-for-men?srsltid=AfmBOoodihsei5NIPCd4pSHi-t85wDrnX8AY-GQdiQ1C9_pSvCBWS8xq"></a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://cdn.shopify.com/s/files/1/0420/7073/7058/files/4MST2267-01-M21.jpg?v=1709731372&quality=20"alt="Stylish T-shirt"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Stylish T-shirt</h4>
+        <p>Price: ₹839</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.montecarlo.in/products/men-green-printed-collar-half-sleeve-t-shirt-224067155-2?srsltid=AfmBOorGb38veWFTJgF3tdrKzi9LCitdICbvB8NO6lWgCgmlRuOtibl8">view details</a>
+      </div>
+     
+      <div class="product-card">
+        <img src="https://www.fabfunda.com/blog/wp-content/uploads/2024/12/Half-sleeve-T-shirts-for-Men-630x840.jpg"alt="Neckline T-shirt"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Neckline T-Shirt</h4>
+        <p>Price: ₹494</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://triprindia.com/products/men-typography-round-neck-cotton-blend-olive-green-t-shirt?srsltid=AfmBOorXh0gVhGUKlFCEe-lk4M3HmQlSP4DAxRVUl1CDt18uci7lSYK0">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVJFjuVIeZvv_ykE22P4Cllh0d_M7j4wBOcQ&s"alt="Style shirt"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Style shirt</h4>
+        <p>Price: ₹599</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.amazon.in/RAIZAX-Stylish-Business-Festival-Regular/dp/B0DXC1PK5H?th=1&psc=1">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.beyoung.in/api/cache/catalog/products/shirt_squre_image_update_14_3_2022/sky_blue_cotton_solid_shirts_for_men_base_02_05_2024_700x933.jpg"alt="plain cotten "style="width:100%; height:150px; object-fit:cover;">
+        <h4>plain cotten</h4>
+        <p>Price: ₹499</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.beyoung.in/sky-blue-formal-shirts-for-men?srsltid=AfmBOopKkYjtvRzkGW2fHKqjsft1_tj-yoh8Zh4SwivUGr4VqBFxgHDg">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.hancockfashion.com/cdn/shop/files/43956Black-yellow40_1_7.jpg?v=1734412306"alt="Floral printed"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Floral printed</h4>
+        <p>Price: ₹849</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.hancockfashion.com/?srsltid=AfmBOoqlOMKm6UH7BwuqP1NsV4Ku20NLOYZvhq2rjQbrAa8mkNrWDy0R">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://thefoomer.in/cdn/shop/products/jpeg-optimizer_PATP5147.jpg?v=1680162712&width=3496"alt="Premium design"style="width:100%; height:150px; object-fit:cover;">
+        <h4>premium design</h4>
+        <p>Price: ₹659</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.shoppersstop.com/brand/HANCOCK">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcTe1v06BzVpN0R9GM7SiWO7I1X4VBMRjVPQ&s"alt="Floral casual"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Floral casual</h4>
+        <p>Price: ₹599</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.indiamart.com/proddetail/men-s-floral-print-shirt-17002254748.html?srsltid=AfmBOopCtnOr5rqQpgIeYEr-wC8qLSFIF8597026YRE7EiS4jmlTo_M0">view details</a>
+      </div>
+
+        <div class="product-card">
+        <img src="https://www.sudarshansaree.com/cdn/shop/files/PRMC101.jpg?v=1712392360"alt="synthetic silk"style="width:100%; height:150px; object-fit:cover;">
+        <h4>synthetic silk</h4>
+        <p>Price: ₹653</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.sudarshansaree.com/products/synthetic-silk-saree-162">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://zaribanaras.com/cdn/shop/files/6_d2ce76ed-7517-4e91-af48-9af6a08b3dee_1024x1024.jpg?v=1701773010"alt="gorgeous purple"style="width:100%; height:150px; object-fit:cover;">
+        <h4>gorgeous purple</h4>
+        <p>Price: ₹246</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.cbazaar.com/in/product/wine-georgette-embroidered-sequins-pre-draped-gorgeous-saree-p-sasce2806wi?srsltid=AfmBOopjNfsOWlL8RSD3Vdanlms2GzSMLHcmoAtliTAgoeEHFqLZ178i">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNV6LklQLnrHSrWL6yT_OXv1qr0aLNfd44pg&s"alt="sage green silk"style="width:100%; height:150px; object-fit:cover;">
+        <h4>sage green silk</h4>
+        <p>Price: ₹987</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.urbanwomania.com/product/sage-green-embroidered-silk-saree/?srsltid=AfmBOookBs79YBs-o1Na3AR7_meZithw48tgjiwmcOPHqT_4JIT8JuK7">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.strollay.com/media/catalog/product/cache/e0da18b0f6592c1f4d77e42391427812/2/3/23304_2_.webp"alt="mauve silk"style="width:100%; height:150px; object-fit:cover;">
+        <h4>mauve silk</h4>
+        <p>Price: ₹468</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.shopethnos.com/products/mauve-purple-designer-embroidered-chiffon-silk-saree?srsltid=AfmBOoq8iz7_qblaOA0dKgZm0Ir53hBtDxPZ6l3BXAODGh4xJ50zd6zn">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://nilormy.com/cdn/shop/files/photo_2024-07-29_18-43-12.jpg?v=1723825360&width=1445"alt="fancy wear"style="width:100%; height:150px; object-fit:cover;">
+        <h4>fancy wear</h4>
+        <p>Price: ₹864</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://vastraan.com/products/vaishnavi-chaitanya-party-wear-lehenga-saree-with-stitched-blouse">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs2jgVm8sBU2M2xuvNrovoS6T4Sp7oMR2XOQ&s"alt="peach plain"style="width:100%; height:150px; object-fit:cover;">
+        <h4>peach plain</h4>
+        <p>Price: ₹346</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.thesecretlabel.com/trousseau-treasures/peach-plain-kurta-set-with-floral-printed-dupatta-set-of-three?srsltid=AfmBOoqWndXoL0nF4YrcxJeYjonvl45UcLHxSrTKBa-gdza-f9nTyViy">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.lovesummer.in/cdn/shop/products/blue-ambar-chikan-kurta-set.jpg?v=1750411288&width=1080"alt="Blue ambar chikan"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Blue ambar chikan</h4>
+        <p>Price: ₹2,343</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.lovesummer.in/products/blue-ambar-chikan-kurta-set?srsltid=AfmBOopFjmab2SngFj6u_mck0dhzziYg9eQ4kqUjCehg-nAzlFVFP2xp">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://dohrindia.com/cdn/shop/files/Lot1-17.jpg?v=1752493982"alt="green floral"style="width:100%; height:150px; object-fit:cover;">
+        <h4>green floral</h4>
+        <p>Price: ₹969</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.misri.in/products/mint-green-floral-print-aalam-kurta-set?srsltid=AfmBOopm7uBKUe9BO92vet7eHbtaY6m8lKv7nVWR4_-2eysiogTIA-sL">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ1a5w1hPxmtIzWkxtiGjqzuyYN2NDX4NPnJ7GLF6MnaFPZWTVJ0esVd3XWX51nWnXIVA&usqp=CAU"alt="Royal blue"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Royal blue </h4>
+        <p>Price: ₹1,669</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.houseofindya.com/royal-blue-printed-pure-muslin-kurta-set-103021/iprdt">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://cdn08.nnnow.com/web-images/large/styles/CBRFTYOCLCU/1741164800831/1.jpg"alt="polo gean"style="width:100%; height:150px; object-fit:cover;">
+        <h4>polo gean</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://www.ajio.com/u-s-polo-assn-women-lightly-washed-wide-leg-jeans/p/469647052_blue?srsltid=AfmBOordghzFfGvSoLXKkRCcPItwb-Yw0dsnPz1QyIwhElvTaH_SAbtZ">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://chemiseimola.com/cdn/shop/products/35284.jpg?v=1647948080"alt="skinny pushup"style="width:100%; height:150px; object-fit:cover;">
+        <h4>skinny pushup</h4>
+        <p>Price: ₹495</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.myntra.com/mango-kim-skinny-push-up-jeans-4348340.htm">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2023/3/DU/QP/FO/123834915/new-product-500x500.jpeg"alt="satin frocks"style="width:100%; height:150px; object-fit:cover;">
+        <h4>stain frocks</h4>
+        <p>Price: ₹829</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://lagorii.com/?srsltid=AfmBOoqnWu5dJF_PKiZaZEBdGTMHncqVHB7QY8i_vz0IOdFWxht6L12B">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://image.made-in-china.com/2f0j00YfKkFZQyrbco/Fashion-New-Design-Casual-Design-Wholesale-Kids-Wear-Sleeveless-Children-Clothes-Crew-Neck-Girls-Dress.jpg"alt="casual design"style="width:100%; height:150px; object-fit:cover;">
+        <h4>casual design</h4>
+        <p>Price: ₹399</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://tomorrowfashion.en.made-in-china.com/product/zQNRslAFXfcM/China-Fashion-New-Design-Casual-Design-Wholesale-Kids-Wear-Sleeveless-Children-Clothes-Crew-Neck-Girls-Dress.html">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://image.made-in-china.com/2f0j00YfKkFZQyrbco/Fashion-New-Design-Casual-Design-Wholesale-Kids-Wear-Sleeveless-Children-Clothes-Crew-Neck-Girls-Dress.jpg"alt="fash design"style="width:100%; height:150px; object-fit:cover;">
+        <h4>fash design</h4>
+        <p>Price: ₹539</p>
+        <p>Rating: ⭐⭐⭐⭐⭐</p>
+        <a href="https://icatomoonyao.en.made-in-china.com/product/SNWxLRAPhscg/China-Fashion-Designer-Dress-Summer-Collection-Children-s-Clothes-Striped-Girls-Casual-Shirt.html">view details</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Category: Toys -->
+  <div class="product-section" id="toys">
+    <h2>Toys</h2>
+    <div class="product-grid">
+      <div class="product-card">
+      <img src="https://samstoy.in/cdn/shop/files/1-18-Rc-Car-4wd-MODE2-Plastic-Power-Wheels-for-Kids-Boys-Toys-Educational-Toys-Remote-Control-Car-Toys-for-Children-samstoy-in-7927.jpg?v=1724868491"alt="name"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Remote Car</h4>
+        <p>Price: ₹539</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.meesho.com/wembley-rc-car-high-speed-mini-124-scale-rechargeable-remote-control-car-for-kids-racing-car-black-red/p/7k101x?srsltid=AfmBOoq1TbIuxsiaKbO7ewoQVOCI8WYF9l_nYb51k74p1T_p4RWB2ma9">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.meesho.com/images/products/445149328/foqbd_512.jpg"alt="name"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Teddy Bear</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.ubuy.co.in/product/8PZOI7BR6-muiteiur-giant-teddy-bear-stuffed-animal-cute-mommy-and-baby-bear-teddy-bear-baby-shower-plush-toy-for-kids-boys-girls-great-gift-for-christmas-valent?srsltid=AfmBOopoSnGwp4drXiWZXhJaQZ-h1pHHyOHedz5JDIE5RDvAVX5SYXC5">view details</a>
+      </div>
+
+      <div class="product-card">
+      <img src="https://www.silkrute.com/images/detailed/2855/41LAQFNzBYS_wrr3-k6.jpg"alt="soft unicorn"style="width:100%; height:150px; object-fit:cover;">
+        <h4>soft unicorn</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://thewhizzkids.in/products/%E2%9C%A8-unicorn-plush-soft-toy-for-kids-40cm-cute-birthday-return-gift-soft-stuffed-toy-for-girls?srsltid=AfmBOoo19do5anlvzLJZV1TJjvFpfNXY-VcTtd7B-DlBgXirkjOnX1EO">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.patoys.in/cdn/shop/files/patoys-kids-ride-on-jeep-four-wheel-drive-ride-ons-44-big-size-toy-car-wn1166-527880.jpg?v=1742743454&width=416"alt="PATOYS"style="width:100%; height:150px; object-fit:cover;">
+        <h4>PATOYS</h4>
+        <p>Price: ₹829</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://isakaabengaluru.com/product/kids-jeep-st30-rubicon/">view details</a>
+      </div>
+
+      <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/811vpIENvmL.jpg"alt="American spring"style="width:100%; height:150px; object-fit:cover;">
+        <h4>American spring</h4>
+        <p>Price: ₹429</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.amazon.com.au/American-Plastic-Toys-Beach-Basket/dp/B01CZTZ12U">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://baybee.co.in/cdn/shop/files/51zqAED3crL_1400x.jpg?v=1745002931"alt="stacking toy"style="width:100%; height:150px; object-fit:cover;">
+        <h4>stacking toy</h4>
+        <p>Price: ₹479</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://storio.in/products/storio-baby-toy-stacking-multicolor-9-rings-for-toddlers-kids-for-6-months-boys-and-girls?srsltid=AfmBOorLNqJlyZADBsgUHG2R_1-1rkj50bCQG7DL7-ZRV8WmxFvexDNO">view details</a>
+      </div>
+
+      <div class="product-card">
+      <img src="https://images-cdn.ubuy.com.sa/66ac7c9868ce0178c32442a4-water-gun-6-pack-super-water-soaker.jpg"alt="water gun"style="width:100%; height:150px; object-fit:cover;">
+        <h4>water gun</h4>
+        <p>Price: ₹323</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.amazon.com.au/Squirter-Swimming-Summer-Outdoor-Blasters/dp/B096WRMMJR?th=1">view details</a>
+      </div>
+    </div>
+  </div>
+
+
+  
+
+   <!-- Category: Chocolate -->
+  <div class="product-section" id="Chocolate">
+    <h2>Chocolate</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://assets.winni.in/product/primary/2022/2/57895.jpeg?dpr=1&w=500"alt="Assorted choco"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Assorted choco</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.winni.in/delight-assorted-chocolate-box/pd/36104">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://cdn.mafrservices.com/pim-content/KWT/media/product/891568/1724574003/891568_main.jpg"alt="m&m's"style="width:100%; height:150px; object-fit:cover;">
+        <h4>m&m's</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.amazon.in/Ms-Milk-Chocolate-Candies-Pack/dp/B08JCR3Q16">view details</a>
+      </div>
+
+       <div class="product-card">
+        <img src="https://images.albertsons-media.com/is/image/ABS/960130180-C1N1?$ng-ecom-pdp-desktop$&defaultImage=Not_Available"alt="lindor choco"style="width:100%; height:150px; object-fit:cover;">
+        <h4>lindor choco</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://shop.coborns.com/store/coborns-marketplace/products/2604721-lindt-lindor-assorted-5-flavor-chocolate-candy-truffles-15-2-oz">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://shop.hersheys.com/dw/image/v2/BCVS_PRD/on/demandware.static/-/Sites-master-us/default/dw182437b8/images/hi-res/PhotoA-701-45560-001_Hsy_MC_Caramel_36-1p4oz_left_open.png?sw=400&sh=400&sm=fit"alt="hershey's"style="width:100%; height:150px; object-fit:cover;">
+        <h4>hershey's</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://shop.hersheys.com/our-brands/hersheys/?srsltid=AfmBOoroujvVf9suHGyNPw06QwtTT9Jg2YAn4kgZk08NtGpPxlUTstgK">view details</a>
+      </div>
+
+       <div class="product-card">
+        <img src="https://assets.oyegifts.com/flowers-n-gifts/vendordata/product/5-dairy-milk-silk-oreo-bournville.jpg"alt="oreo dairy"style="width:100%; height:150px; object-fit:cover;">
+        <h4>orey dairy</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.flipkart.com/cadbury-dairy-milk-oreo-chocolate-300gm-bars/p/itm10b7b3587c62b">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://img.cdnx.in/179131/1648218252137_SKU-0023_0.jpg?width=600&format=webp"alt="crispello"style="width:100%; height:150px; object-fit:cover;">
+        <h4>crispello</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.giftstoindia24x7.com/i/aoc-crispello">view details</a>
+      </div>
+    </div>
+  </div>
+
+
+   <!-- Category: Accessories -->
+  <div class="product-section" id="Accessories">
+    <h2>Accessories</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://imoostore.in/cdn/shop/files/Smart_Watch_for_Kids_-_imoo_Z1_Watchphone_Beauty_Shots.webp?v=1736400914&width=1024"alt="Watch"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Watch</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.ubuy.co.in/product/JALBDATPY-smart-watch-for-women-men-couple-friends-1-95-bundle?srsltid=AfmBOor9UUqSQrw2NgvWHGerL3CJjnVWkNvAH24JAz2V6VqbDHbdLsj1">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61stqQS17GL._UY1100_.jpg"alt="Bracelet"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Bracelet</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.amazon.in/Venzina%C2%AE-Crystal-Bracelet-Cinnamoroll-Friendship/dp/B0CXHYNR5N">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://leshya.com/cdn/shop/files/WhatsAppImage2023-06-06at5.31.22PM_1_48061b21-7ba0-4158-808e-f03cc1eef09f.jpg?v=1688645795"alt="Bangles"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Bangles</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://niceramk.click/product_tag/108332193_.html">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/61LTJSjq18L._UY1100_.jpg"alt="Earings"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Earings</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.amazon.in/Shining-Diva-Fashion-Stylish-Earrings/dp/B07NQ1NWSY">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://rimli.in/cdn/shop/files/Isika_Kundan_Necklace.jpg?v=1729690951"alt="Neckset"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Neckset</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://rimli.in/products/isika-kundan-necklace-set?srsltid=AfmBOoripE2Gdxeli0nxF-PTu9oRxovL_hmDSlc-Fw_eaRJvPmCw8pLz">view details</a>
+      </div>
+    </div>
+  </div>
+
+
+   <!-- Category: Travel & Luggage -->
+  <div class="product-section" id="Travel & Luggage">
+    <h2>Travel & Luggage</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://rukminim2.flixcart.com/image/704/844/xif0q/suitcase/g/o/s/61-3-luggage-20-24-28-inch-combo-set-trolley-bag-travel-bag-original-imah5wa3zmrqesth.jpeg?q=90&crop=false"alt="Stunnerz"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Stunnerz</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.flipkart.com/stunnerz-3-luggage-20-24-28-inch-combo-set-trolley-bag-travel-suitcase-51cm-61cm-71cm-pack-3-samll-medium-large-maroon-cabin-check-in-set-28-inch/p/itm59c320d645d17">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://www.leatherworldonline.net/cdn/shop/products/610GhVPM9-L._UL1100.jpg?v=1662551631&width=1445"alt="Leather world"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Leather world</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.leatherworldonline.net/products/leather-world-24-inch-nylon-large-travel-duffel-men-luggage-bag-women-blue-db4014?srsltid=AfmBOoo-Alj6RJKg8A2NzhMYlQmyMJlPQAeKi2xkRnckUsN-leVlVFaK">view details</a>
+      </div>
+
+      <div class="product-card">
+        <img src="https://cdn.shopclues.com/images1/thumbnails/117099/320/320/153359288-117099861-1682326405.jpg"alt="Strolley"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Strolley</h4>
+        <p>Price: ₹1,299</p>
+        <p>Rating: ⭐⭐⭐⭐☆</p>
+        <a href="https://www.indiamart.com/proddetail/luggage-strolley-bag-11818220855.html?srsltid=AfmBOorF0ca1qZBgHFeeYhesziuR9xf6_qhaosCyCzZw6bjdi4c-gOMV">view details</a>
+      </div>
+      
+      <div class="product-card">
+        <img src="https://www.jiomart.com/images/product/original/rvbobzldrv/genie-bloom-trolley-bag-set-of-2-cabin-57cm-medium-68cm-soft-side-travel-bag-for-women-8-wheel-luggage-suitcase-for-travelling-with-expander-and-complimentary-vanity-pouch-wine-red-product-images-orvbobzldrv-p609399034-0-202406191850.jpg?im=Resize=(420,420)"alt="Genoie bloom"style="width:100%; height:150px; object-fit:cover;">
+        <h4>Genie bloom</h4>
+        <p>Price: ₹699</p>
+        <p>Rating: ⭐⭐⭐☆☆</p>
+        <a href="https://www.myntra.com/trolley-bag/genie/genie-bloom-set-of-3-printed-soft-sided-trolley-bags/29969025/buy">view details</a>
+      </div>
+    </div>
+  </div>
+
+
+   
+  <footer>
+    <p>&copy; 2025 MyShop Dashboard</p>
+  </footer>
+
+  <script>
+    function showCategory(categoryId) {
+      const sections = document.querySelectorAll('.product-section');
+      sections.forEach(section => {
+        section.style.display = 'none';
+      });
+
+      const selectedSection = document.getElementById(categoryId);
+      if (selectedSection) {
+        selectedSection.style.display = 'block';
+      }
+    }
+
+</section>
+
+</body>
+</html>
+
+
+

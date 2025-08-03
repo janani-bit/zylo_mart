@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Management - Admin</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; margin: 0; padding: 20px; }
+    h1 { text-align: center; color: #2e3a59; }
+
+    .filters { display: flex; gap: 10px; justify-content: center; margin-bottom: 15px; }
+    input, select { padding: 6px; font-size: 14px; }
+
+    table { width: 100%; background: #fff; border-collapse: collapse; margin-top: 10px; }
+    th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: center; }
+    button { padding: 6px 10px; margin: 2px; cursor: pointer; }
+
+    .modal, .overlay {
+      display: none; position: fixed; top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: 1000;
+    }
+
+    .modal-content {
+      position: absolute; top: 10%; left: 50%;
+      transform: translateX(-50%);
+      background: white; padding: 20px;
+      width: 600px;
+      box-shadow: 0 0 10px #333;
+    }
+
+    .modal h3 { margin-top: 0; }
+
+    .overlay { background: rgba(0,0,0,0.4); z-index: 999; }
+
+    .close-btn { float: right; cursor: pointer; font-weight: bold; }
+    .item-row input { width: 50px; text-align: center; }
+  </style>
+</head>
+<body>
+
+<h1>Order Management</h1>
+
+<div class="filters">
+  <select id="statusFilter" onchange="filterOrders()">
+    <option value="All">All Statuses</option>
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Complete">Complete</option>
+  </select>
+  <input type="text" id="customerFilter" placeholder="Customer Name" oninput="filterOrders()">
+  <input type="date" id="fromDate" onchange="filterOrders()">
+  <input type="date" id="toDate" onchange="filterOrders()">
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Order ID</th>
+      <th>Customer</th>
+      <th>Status</th>
+      <th>Total</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="orderTableBody"></tbody>
+</table>
+
+<div class="overlay" id="overlay" onclick="closeModal()"></div>
+<div class="modal" id="orderModal">
+  <div class="modal-content">
+    <span class="close-btn" onclick="closeModal()">×</span>
+    <h3>Order Details</h3>
+    <p><strong>Order ID:</strong> <span id="modalOrderId"></span></p>
+    <p><strong>Customer:</strong> <span id="modalCustomer"></span></p>
+
+    <h4>Items:</h4>
+    <div id="modalItems"></div>
+
+    <h4>Status:</h4>
+    <select id="modalStatus">
+      <option>Pending</option>
+      <option>In Progress</option>
+      <option>Complete</option>
+    </select>
+
+    <h4>Shipping Info:</h4>
+    <textarea id="modalShipping" rows="3" style="width:100%"></textarea>
+
+    <div style="margin-top:10px;">
+      <button onclick="saveOrder()">Save</button>
+      <button onclick="deleteOrder()">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let orders = [
+  {
+    id: 'ORD001',
+    customer: 'Alice',
+    status: 'Pending',
+    date: '2025-08-01',
+    total: 50.0,
+    items: [{ product: 'Shoes', qty: 2, price: 25 }],
+    shipping: '123 Street, City'
+  },
+  {
+    id: 'ORD002',
+    customer: 'John',
+    status: 'In Progress',
+    date: '2025-07-30',
+    total: 30.0,
+    items: [{ product: 'T-shirt', qty: 1, price: 15 }, { product: 'Cap', qty: 1, price: 15 }],
+    shipping: '456 Road, Town'
+  },
+  {
+    id: 'ORD003',
+   customer: 'madhu',
+    status: 'delivered',
+    date: '2025-06-25',
+    total: 60.0,
+    items:  [{ product: 'kutha', qty: 1, price: 40 }, { product: 'hair clip', qty: 1, price: 20 }],
+    shipping: '5 voc,city'
+  },
+  {
+    id: 'ORD004',
+   customer: 'jai',
+    status: 'In Progress',
+    date: '2025-09-09',
+    total: 170.0,
+    items:  [{ product: 'Jeans', qty: 1, price: 170 }],
+    shipping: '132 street, main, town'
+  },
+  {
+    id: 'ORD005',
+  customer: 'mohan',
+    status: 'Pending',
+    date: '2025-08-09',
+    total: 190.0,
+    items:  [{ product: 'shoe', qty: 1, price: 190 }],
+    shipping: '9,south street, city'
+  },
+  {
+    id: 'ORD006',
+   customer: 'Ragul',
+    status: 'delivered',
+    date: '2025-05-05',
+    total: 240.0,
+    items:  [{ product: 'Shirt', qty: 1, price: 180 }, { product: 'pant belt', qty: 1, price: 60 }],
+    shipping: '3/4,east st, town'
+  },
+  {
+    id: 'ORD007',
+    customer: 'Emily',
+    status: 'In Progress',
+    date: '2025-08-25',
+    total: 1843.0,
+    items:  [{ product: 'Watch', qty: 1, price: 1843 }],
+    shipping: '44,main st,town'
+  },
+  {
+    id: 'ORD008',
+    customer: 'David',
+    status: 'delivered',
+    date: '2025-05-28',
+    total: 240.0,
+    items:  [{ product: 'Pillow cover', qty: 5, price: 240 }],
+    shipping: '5/99,south st,mgm'
+  },
+  {
+    id: 'ORD009',
+   customer: 'Sneha',
+    status: 'In Progress',
+    date: '2025-12-15',
+    total: 532.0,
+    items:  [{ product: 'Saree', qty: 1, price: 532}],
+    shipping: '4/5,north st,vlst town'
+  },
+];
+
+let selectedOrder = null;
+function renderTable() {
+  const tbody = document.getElementById('orderTableBody');
+  tbody.innerHTML = '';
+  const status = document.getElementById('statusFilter').value;
+  const cust = document.getElementById('customerFilter').value.toLowerCase();
+  const from = document.getElementById('fromDate').value;
+  const to = document.getElementById('toDate').value;
+
+  orders.forEach((o, index) => {
+    const orderDate = new Date(o.date);
+    const fromDate = from ? new Date(from) : null;
+    const toDate = to ? new Date(to) : null;
+
+    const matchCustomer = cust === '' || o.customer.toLowerCase().includes(cust);
+    const matchStatus = status === 'All' || o.status === status;
+    const matchDate =
+      (!fromDate || orderDate >= fromDate) &&
+      (!toDate || orderDate <= toDate);
+
+    if (matchCustomer && matchStatus && matchDate) {
+      tbody.innerHTML += `
+        <tr>
+          <td>${index + 1}</td>
+          <td>${o.id}</td>
+          <td>${o.customer}</td>
+          <td>${o.status}</td>
+          <td>$${o.total.toFixed(2)}</td>
+          <td>
+            <button onclick="viewOrder('${o.id}')">View</button>
+            <button onclick="viewOrder('${o.id}')">Update</button>
+            <button onclick="deleteOrder('${o.id}', true)">Delete</button>
+          </td>
+        </tr>
+      `;
+    }
+  });
+}
+
+function viewOrder(id) {
+  selectedOrder = orders.find(o => o.id === id);
+  if (!selectedOrder) return;
+
+  document.getElementById('modalOrderId').textContent = selectedOrder.id;
+  document.getElementById('modalCustomer').textContent = selectedOrder.customer;
+  document.getElementById('modalStatus').value = selectedOrder.status;
+  document.getElementById('modalShipping').value = selectedOrder.shipping;
+
+  const itemHtml = selectedOrder.items.map(item =>
+    `<p>${item.product} - Qty: ${item.qty}, ₹${item.price}</p>`
+  ).join('');
+  document.getElementById('modalItems').innerHTML = itemHtml;
+
+  document.getElementById('orderModal').style.display = 'block';
+  document.getElementById('overlay').style.display = 'block';
+}
+
+function closeModal() {
+  document.getElementById('orderModal').style.display = 'none';
+  document.getElementById('overlay').style.display = 'none';
+  selectedOrder = null;
+}
+
+function saveOrder() {
+  if (!selectedOrder) return;
+
+  selectedOrder.status = document.getElementById('modalStatus').value;
+  selectedOrder.shipping = document.getElementById('modalShipping').value;
+  alert(`Order ${selectedOrder.id} updated.`);
+  closeModal();
+  renderTable();
+}
+
+function deleteOrder(id = null, isFromTable = false) {
+  const orderIdToDelete = id || (selectedOrder && selectedOrder.id);
+  if (!orderIdToDelete) return;
+
+  if (confirm(`Delete order ${orderIdToDelete}?`)) {
+    orders = orders.filter(o => o.id !== orderIdToDelete);
+    closeModal();
+    renderTable();
+  }
+}
+
+function filterOrders() {
+  renderTable();
+}
+
+renderTable();
+</script>

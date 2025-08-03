@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Wishlist - ZYLOMART</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #64b5f6, #f06292); /* blue-pink gradient */
+      color: white;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-style: italic;
+      font-size: 32px;
+      margin: 0;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    .wishlist-item {
+      background-color: rgba(255, 255, 255, 0.1);
+      border: 1px solid #fff;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .wishlist-item img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .wishlist-details {
+      flex-grow: 1;
+    }
+
+    .wishlist-details h3 {
+      margin: 0 0 10px;
+    }
+
+    .wishlist-details p {
+      margin: 4px 0;
+    }
+
+    .actions button {
+      padding: 8px 12px;
+      margin-top: 10px;
+      background-color: #fff;
+      color: #e91e63;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .actions button:hover {
+      background-color: #ffd1e4;
+    }
+
+    a.back-link {
+      display: inline-block;
+      margin-top: 30px;
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Your Wishlist</h1>
+</header>
+
+<div class="container">
+
+  <!-- Wishlist Item 1 -->
+  <div class="wishlist-item">
+    <img src="https://via.placeholder.com/120x120.png?text=Product+1" alt="Product 1">
+    <div class="wishlist-details">
+      <h3>Blue Ocean Perfume</h3>
+      <p>Price: ₹1539</p>
+      <p>Rating: ⭐⭐⭐⭐☆</p>
+      <div class="actions">
+        <button>Add to Cart</button>
+        <button>Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Item 2 -->
+  <div class="wishlist-item">
+    <img src="https://via.placeholder.com/120x120.png?text=Product+2" alt="Product 2">
+    <div class="wishlist-details">
+      <h3>Wireless Earbuds</h3>
+      <p>Price: ₹2199</p>
+      <p>Rating: ⭐⭐⭐⭐☆</p>
+      <div class="actions">
+        <button>Add to Cart</button>
+        <button>Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Item 3 -->
+  <div class="wishlist-item">
+    <img src="https://via.placeholder.com/120x120.png?text=Product+3" alt="Product 3">
+    <div class="wishlist-details">
+      <h3>Smartwatch X1</h3>
+      <p>Price: ₹3999</p>
+      <p>Rating: ⭐⭐⭐⭐☆</p>
+      <div class="actions">
+        <button>Add to Cart</button>
+        <button>Remove</button>
+      </div>
+    </div>
+  </div>
+
+  <a href="index.html" class="back-link">⬅️ Back to Home</a>
+
+</div>
+
+</body>
+</html>
